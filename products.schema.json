@@ -1,0 +1,74 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "bitelog product catalog",
+  "description": "Catalog of products downloaded by the bitelog Android app. Uniqueness of id and barcode cannot be expressed in JSON Schema; the app rejects the whole file when either is duplicated.",
+  "type": "object",
+  "required": ["schemaVersion", "products"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "products": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/product" }
+    }
+  },
+  "definitions": {
+    "product": {
+      "type": "object",
+      "required": ["id", "name", "unit", "per100", "updatedAt"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "not": { "pattern": "^own-" },
+          "description": "Stable identifier, unique in the file. Never change it after a rename. May not start with 'own-' (reserved for products created on the phone)."
+        },
+        "barcode": {
+          "type": "string",
+          "pattern": "^[0-9]{8,14}$",
+          "description": "Optional barcode as text (leading zeros matter). Unique in the file."
+        },
+        "name": { "type": "string", "minLength": 1 },
+        "brand": { "type": "string", "minLength": 1 },
+        "unit": {
+          "enum": ["g", "ml"],
+          "description": "Unit of per100, packageSize and servingSize."
+        },
+        "per100": {
+          "type": "object",
+          "required": ["kcal", "protein", "fat", "carbs"],
+          "additionalProperties": false,
+          "description": "Values per 100 g or 100 ml, depending on unit.",
+          "properties": {
+            "kcal": { "type": "number", "minimum": 0 },
+            "protein": { "type": "number", "minimum": 0 },
+            "fat": { "type": "number", "minimum": 0 },
+            "carbs": { "type": "number", "minimum": 0 }
+          }
+        },
+        "packageSize": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Whole package content in unit."
+        },
+        "servingSize": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Typical serving in unit. The app suggests 100 when missing."
+        },
+        "photo": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]+\\.webp$",
+          "description": "File name of a WebP photo in photos/, longer side about 400 px."
+        },
+        "updatedAt": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "ISO date (YYYY-MM-DD) of the last change of this product. Bump it whenever you edit the product or its photo."
+        }
+      }
+    }
+  }
+}
