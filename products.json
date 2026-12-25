@@ -11,6 +11,7 @@
       "per100": { "kcal": 114, "protein": 26, "fat": 1.1, "carbs": 0 },
       "packageSize": 130,
       "servingSize": 130,
+      "ingredientsText": "tuńczyk (Katsuwonus pelamis), woda, sól",
       "updatedAt": "2026-12-25"
     },
     {
@@ -22,6 +23,7 @@
       "per100": { "kcal": 190, "protein": 25, "fat": 10, "carbs": 0 },
       "packageSize": 130,
       "servingSize": 130,
+      "ingredientsText": "tuńczyk (Katsuwonus pelamis), olej słonecznikowy, sól",
       "updatedAt": "2026-12-25"
     },
     {
@@ -32,6 +34,7 @@
       "unit": "g",
       "per100": { "kcal": 123, "protein": 21.5, "fat": 3, "carbs": 2.4 },
       "packageSize": 100,
+      "ingredientsText": "mięso z piersi kurczaka, sól, skrobia, cukier, przyprawy, ekstrakty przypraw, stabilizatory, przeciwutleniacz, substancja konserwująca",
       "updatedAt": "2026-12-25"
     },
     {
@@ -42,6 +45,7 @@
       "unit": "g",
       "per100": { "kcal": 195, "protein": 9.9, "fat": 12.7, "carbs": 10 },
       "packageSize": 600,
+      "ingredientsText": "filety ze śledzia atlantyckiego (Clupea harengus), olej rzepakowy, woda, cebula marynowana, cukier, ocet spirytusowy, sól, przyprawy, substancje konserwujące",
       "updatedAt": "2026-12-25"
     },
     {
@@ -53,6 +57,19 @@
       "per100": { "kcal": 123, "protein": 18, "fat": 4, "carbs": 3.7 },
       "packageSize": 250,
       "servingSize": 125,
+      "ingredientsText": "mleko pasteryzowane, kultury bakterii fermentacji mlekowej",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pilos-high-protein-yellow-cheese",
+      "barcode": "5902208001290",
+      "name": "Ser żółty High Protein",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 198, "protein": 31, "fat": 8.2, "carbs": 0 },
+      "packageSize": 200,
+      "servingSize": 14,
+      "ingredientsText": "mleko, sól, kultury bakterii, podpuszczka",
       "updatedAt": "2026-12-25"
     },
     {
@@ -61,6 +78,7 @@
       "unit": "g",
       "per100": { "kcal": 143, "protein": 12.6, "fat": 9.5, "carbs": 0.7 },
       "servingSize": 50,
+      "ingredientsText": "jajko kurze",
       "updatedAt": "2026-12-25"
     }
   ]
