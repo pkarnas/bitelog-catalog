@@ -80,6 +80,72 @@
       "servingSize": 50,
       "ingredientsText": "jajko kurze",
       "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pilos-cottage-cheese-light",
+      "barcode": "5900820022280",
+      "name": "Serek wiejski lekki",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 85, "protein": 12, "fat": 3, "carbs": 2.5 },
+      "packageSize": 200,
+      "servingSize": 200,
+      "ingredientsText": "ziarna twarogowe, śmietanka, sól",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pilos-high-protein-hazelnut-pudding",
+      "name": "Pudding orzech laskowy",
+      "brand": "Pilos High Protein",
+      "unit": "g",
+      "per100": { "kcal": 84, "protein": 10, "fat": 2, "carbs": 6.3 },
+      "packageSize": 200,
+      "servingSize": 200,
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "k-classic-cottage-cheese-light",
+      "name": "Serek wiejski lekki",
+      "brand": "K-Classic",
+      "unit": "g",
+      "per100": { "kcal": 81, "protein": 13.6, "fat": 2.9, "carbs": 0 },
+      "packageSize": 200,
+      "servingSize": 200,
+      "ingredientsText": "ziarna twarogowe, śmietanka, sól",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "mlekovita-sba-wpc-80-vanilla",
+      "barcode": "5900512984797",
+      "name": "SBA WPC 80 wanilia 700g",
+      "brand": "Mlekovita",
+      "unit": "g",
+      "per100": { "kcal": 394, "protein": 76, "fat": 6, "carbs": 9 },
+      "packageSize": 700,
+      "servingSize": 12,
+      "ingredientsText": "koncentrat białek serwatkowych (z mleka krowiego), aromaty, substancja słodząca: sukraloza, emulgator: lecytyny, sól, substancja zagęszczająca: guma arabska, barwnik: karoteny",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pikok-pure-chicken-breast-slices",
+      "name": "Filet z piersi kurczaka w plastrach",
+      "brand": "Pikok Pure",
+      "unit": "g",
+      "per100": { "kcal": 112, "protein": 22, "fat": 2, "carbs": 1.72 },
+      "servingSize": 25,
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "pureway-wpc-85-chocolate",
+      "barcode": "5904044974011",
+      "name": "WPC 85 czekolada 700g",
+      "brand": "PureWay",
+      "unit": "g",
+      "per100": { "kcal": 356, "protein": 85, "fat": 1.9, "carbs": 4.8 },
+      "packageSize": 700,
+      "servingSize": 30,
+      "ingredientsText": "koncentrat białka serwatkowego (z mleka)",
+      "updatedAt": "2026-12-25"
     }
   ]
 }
