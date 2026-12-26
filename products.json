@@ -247,6 +247,60 @@
       "servingSize": 100,
       "ingredientsText": "mięso z kurczaka ze skórą (nogi, skrzydełka z rosołu), woda, sól",
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "boiled-potatoes",
+      "name": "Ziemniaki gotowane",
+      "unit": "g",
+      "per100": { "kcal": 86, "protein": 1.7, "fat": 0.1, "carbs": 18.8 },
+      "servingSize": 200,
+      "ingredientsText": "ziemniaki, woda, sól",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "pork-cutlet-breaded",
+      "name": "Kotlet schabowy",
+      "unit": "g",
+      "per100": { "kcal": 265, "protein": 19.5, "fat": 16.5, "carbs": 9.5 },
+      "servingSize": 150,
+      "ingredientsText": "schab wieprzowy bez kości, mąka pszenna, jaja, bułka tarta, tłuszcz do smażenia, sól, pieprz",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "minced-pork-cutlet",
+      "name": "Kotlet mielony",
+      "unit": "g",
+      "per100": { "kcal": 240, "protein": 18, "fat": 15.5, "carbs": 7 },
+      "servingSize": 100,
+      "ingredientsText": "mięso mielone wieprzowe, cebula, bułka namoczona lub bułka tarta, jajko, olej do smażenia, przyprawy",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "beetroot-salad-homemade",
+      "name": "Buraczki domowe",
+      "unit": "g",
+      "per100": { "kcal": 43, "protein": 1.7, "fat": 0.2, "carbs": 9.2 },
+      "servingSize": 100,
+      "ingredientsText": "buraki ćwikłowe, sok z cytryny lub ocet, sól, pieprz",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "pickled-cucumbers-homemade",
+      "name": "Ogórki kiszone domowe",
+      "unit": "g",
+      "per100": { "kcal": 12, "protein": 0.9, "fat": 0.1, "carbs": 1.4 },
+      "servingSize": 70,
+      "ingredientsText": "ogórki gruntowe, woda, sól kamienna, koper, czosnek, chrzan",
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "sauerkraut-carrot-salad",
+      "name": "Surówka z kapusty kiszonej i marchewki",
+      "unit": "g",
+      "per100": { "kcal": 58, "protein": 1.2, "fat": 3.5, "carbs": 5.6 },
+      "servingSize": 100,
+      "ingredientsText": "kapusta kiszona, marchew, cebula, olej roślinny, cukier lub przyprawy do smaku",
+      "updatedAt": "2026-12-26"
     }
   ]
 }
