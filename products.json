@@ -123,9 +123,9 @@
       "per100": { "kcal": 394, "protein": 76, "fat": 6, "carbs": 9 },
       "packageSize": 700,
       "servingSize": 30,
-      "photo": "5900512984797.webp",
+      "photo": "mlekovita-sba-wpc-80-vanilla.webp",
       "ingredientsText": "koncentrat białek serwatkowych (z mleka krowiego), aromaty, substancja słodząca: sukraloza, emulgator: lecytyny, sól, substancja zagęszczająca: guma arabska, barwnik: karoteny",
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "pikok-pure-chicken-breast-slices",
@@ -145,9 +145,22 @@
       "per100": { "kcal": 356, "protein": 85, "fat": 1.9, "carbs": 4.8 },
       "packageSize": 700,
       "servingSize": 30,
-      "photo": "5904044974011.webp",
+      "photo": "pureway-wpc-85-chocolate.webp",
       "ingredientsText": "koncentrat białka serwatkowego (z mleka)",
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "pureway-wpc-85-vanilla",
+      "barcode": "5904044974035",
+      "name": "WPC 85 wanilia 700g",
+      "brand": "PureWay",
+      "unit": "g",
+      "per100": { "kcal": 356, "protein": 85, "fat": 1.9, "carbs": 4.8 },
+      "packageSize": 700,
+      "servingSize": 30,
+      "photo": "pureway-wpc-85-vanilla.webp",
+      "ingredientsText": "koncentrat białka serwatkowego (z mleka)",
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "rye-bread-sourdough",
