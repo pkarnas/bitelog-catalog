@@ -49,7 +49,7 @@
       "updatedAt": "2026-12-25"
     },
     {
-      "id": "pilos-semi-fat-quark",
+      "id": "pilos-semi-fat-quark-250g",
       "barcode": "20761196",
       "name": "Twaróg półtłusty",
       "brand": "Pilos",
@@ -58,7 +58,20 @@
       "packageSize": 250,
       "servingSize": 125,
       "ingredientsText": "mleko pasteryzowane, kultury bakterii fermentacji mlekowej",
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "pilos-semi-fat-quark-275g",
+      "barcode": "20858063",
+      "name": "Twaróg półtłusty naturalny 4,2%",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 119, "protein": 17, "fat": 4.2, "carbs": 3.4 },
+      "packageSize": 275,
+      "servingSize": 137.5,
+      "photo": "pilos-semi-fat-quark-275g.webp",
+      "ingredientsText": "mleko, bakterie fermentacji mlekowej",
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "pilos-high-protein-yellow-cheese",
@@ -90,8 +103,9 @@
       "per100": { "kcal": 85, "protein": 12, "fat": 3, "carbs": 2.5 },
       "packageSize": 200,
       "servingSize": 200,
+      "photo": "pilos-cottage-cheese-light.webp",
       "ingredientsText": "ziarna twarogowe, śmietanka, sól",
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "pilos-high-protein-hazelnut-pudding",
@@ -161,6 +175,58 @@
       "photo": "pureway-wpc-85-vanilla.webp",
       "ingredientsText": "koncentrat białka serwatkowego (z mleka)",
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "krasnystaw-kefir-420g",
+      "barcode": "5902057001748",
+      "name": "Kefir 420g",
+      "brand": "Krasnystaw",
+      "unit": "g",
+      "per100": { "kcal": 50, "protein": 3.4, "fat": 2, "carbs": 4.7 },
+      "packageSize": 420,
+      "servingSize": 420,
+      "photo": "krasnystaw-kefir-420g.webp",
+      "ingredientsText": "mleko, białka mleka, żywe kultury bakterii i drożdży kefirowych",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "pilos-high-protein-milk-drink-vanilla",
+      "barcode": "4056489406662",
+      "name": "High Protein napój mleczny o smaku waniliowym",
+      "brand": "Pilos",
+      "unit": "ml",
+      "per100": { "kcal": 65, "protein": 10.6, "fat": 0.2, "carbs": 5.2 },
+      "packageSize": 330,
+      "servingSize": 330,
+      "photo": "pilos-high-protein-milk-drink-vanilla.webp",
+      "ingredientsText": "80 % białka mleka, 19 % mleko odtłuszczone, aromat, ekstrakt z wanilii Bourbon, substancja słodząca: sukraloza, barwnik: karoteny",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "storck-toffifee-15p",
+      "barcode": "4014400934496",
+      "name": "Toffifee (15 szt.)",
+      "brand": "Storck",
+      "unit": "g",
+      "per100": { "kcal": 521, "protein": 6, "fat": 29, "carbs": 58.9 },
+      "packageSize": 125,
+      "servingSize": 8.3,
+      "photo": "storck-toffifee-15p.webp",
+      "ingredientsText": "cukier, tłuszcze roślinne (palmowy, shea), orzechy laskowe, syrop glukozowy, odtłuszczone mleko w proszku, substancja utrzymująca wilgoć: sorbitole, miazga kakaowa, mleko zagęszczone odtłuszczone, zagęszczona słodka serwatka, laktoza, kakao niskotłuszczowe, tłuszcz kakaowy, tłuszcz mleczny, syrop sacharozowy, produkt z serwatki, emulgator: lecytyny (soja), sól, aromaty",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "wawel-tiramisu-pralines-9p",
+      "barcode": "5900102029648",
+      "name": "Tiramisu czekoladki nadziewane (9 szt.)",
+      "brand": "Wawel",
+      "unit": "g",
+      "per100": { "kcal": 520, "protein": 5.6, "fat": 28, "carbs": 57 },
+      "packageSize": 160,
+      "servingSize": 17.8,
+      "photo": "wawel-tiramisu-pralines-9p.webp",
+      "ingredientsText": "czekolada 42% (cukier, miazga kakaowa, tłuszcz kakaowy, tłuszcz roślinny (shea), emulgator: lecytyny), cukier, tłuszcz roślinny (palmowy), mleko w proszku odtłuszczone 7,1%, syrop glukozowy, śmietanka kremowa (z mleka), wafle (mąka pszenna, skrobia ziemniaczana, tłuszcz palmowy, sól), mleko zagęszczone słodzone (mleko, cukier), serwatka w proszku (z mleka), kawa naturalna 0,6%, żółtko jaja w proszku, emulgator: lecytyny, substancja utrzymująca wilgoć: inwertaza, aromat naturalny",
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "rye-bread-sourdough",
