@@ -417,6 +417,7 @@
     },
     {
       "id": "lays-oven-baked-grilled-paprika-110g",
+      "barcode": "5900259133366",
       "name": "Oven Baked Grilled Paprika (110 g)",
       "brand": "Lay's",
       "unit": "g",
@@ -429,6 +430,7 @@
     },
     {
       "id": "lays-oven-baked-salted-110g",
+      "barcode": "5900259128652",
       "name": "Oven Baked Salted (110 g)",
       "brand": "Lay's",
       "unit": "g",
