@@ -426,6 +426,18 @@
       "photo": "lays-oven-baked-grilled-paprika-110g.webp",
       "ingredientsText": "płatki ziemniaczane (60%), skrobia, olej rzepakowy, cukier, emulgatory (lecytyny, mono- i diglicerydy kwasów tłuszczowych), papryka w proszku, sól, preparat serwatkowy z mleka, cebula w proszku, chlorek potasu, glukoza, regulatory kwasowości (kwas cytrynowy, kwas jabłkowy), aromaty, barwnik (ekstrakt z papryki), czosnek w proszku, mąka z karobu, wędzony olej słonecznikowy",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "lays-oven-baked-salted-110g",
+      "name": "Oven Baked Salted (110 g)",
+      "brand": "Lay's",
+      "unit": "g",
+      "per100": { "kcal": 443, "protein": 5.5, "fat": 14, "carbs": 71 },
+      "packageSize": 110,
+      "servingSize": 55,
+      "photo": "lays-oven-baked-salted-110g.webp",
+      "ingredientsText": "płatki ziemniaczane (61%), skrobia, olej rzepakowy, cukier, emulgatory (lecytyny, mono- i diglicerydy kwasów tłuszczowych), sól morska (0,48%), sól (0,32%), aromaty, glukoza, regulator kwasowości (kwas cytrynowy)",
+      "updatedAt": "2026-12-28"
     }
   ]
 }
