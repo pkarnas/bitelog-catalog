@@ -453,6 +453,16 @@
       "photo": "lays-oven-baked-grilled-vegetables-110g.webp",
       "ingredientsText": "płatki ziemniaczane (59%), skrobia, olej rzepakowy, cukier, emulgatory (lecytyny, mono- i diglicerydy kwasów tłuszczowych), sól, glukoza, aromaty, papryka w proszku, cebula w proszku, regulatory kwasowości (kwas cytrynowy, kwas jabłkowy), chlorek potasu, pomidor w proszku, czosnek w proszku, pietruszka, wędzona maltodekstryna, barwnik (ekstrakt z papryki), wędzony olej słonecznikowy",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "greek-style-fish-grenadier-homemade",
+      "name": "Ryba po grecku (miruna, domowa)",
+      "unit": "g",
+      "per100": { "kcal": 125, "protein": 11, "fat": 6, "carbs": 7.5 },
+      "servingSize": 150,
+      "photo": "greek-style-fish-grenadier-homemade.webp",
+      "ingredientsText": "miruna (filet), marchew, pietruszka, seler, cebula, koncentrat pomidorowy, olej roślinny, mąka pszenna, sól, pieprz, liść laurowy, ziele angielskie",
+      "updatedAt": "2026-12-28"
     }
   ]
 }
