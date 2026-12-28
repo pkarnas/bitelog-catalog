@@ -438,6 +438,19 @@
       "photo": "lays-oven-baked-salted-110g.webp",
       "ingredientsText": "płatki ziemniaczane (61%), skrobia, olej rzepakowy, cukier, emulgatory (lecytyny, mono- i diglicerydy kwasów tłuszczowych), sól morska (0,48%), sól (0,32%), aromaty, glukoza, regulator kwasowości (kwas cytrynowy)",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "lays-oven-baked-grilled-vegetables-110g",
+      "barcode": "5900259127679",
+      "name": "Oven Baked Grilled Vegetables (110 g)",
+      "brand": "Lay's",
+      "unit": "g",
+      "per100": { "kcal": 442, "protein": 5.6, "fat": 14, "carbs": 70 },
+      "packageSize": 110,
+      "servingSize": 55,
+      "photo": "lays-oven-baked-grilled-vegetables-110g.webp",
+      "ingredientsText": "płatki ziemniaczane (59%), skrobia, olej rzepakowy, cukier, emulgatory (lecytyny, mono- i diglicerydy kwasów tłuszczowych), sól, glukoza, aromaty, papryka w proszku, cebula w proszku, regulatory kwasowości (kwas cytrynowy, kwas jabłkowy), chlorek potasu, pomidor w proszku, czosnek w proszku, pietruszka, wędzona maltodekstryna, barwnik (ekstrakt z papryki), wędzony olej słonecznikowy",
+      "updatedAt": "2026-12-28"
     }
   ]
 }
