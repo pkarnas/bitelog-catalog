@@ -380,6 +380,16 @@
       "servingSize": 100,
       "ingredientsText": "kapusta kiszona, marchew, cebula, olej roślinny, cukier lub przyprawy do smaku",
       "updatedAt": "2026-12-26"
-    }
+    },
+    {
+      "id": "vegetable-salad-no-mayo-homemade",
+      "name": "Sałatka jarzynowa bez majonezu (domowa)",
+      "unit": "g",
+      "per100": { "kcal": 82, "protein": 3, "fat": 2, "carbs": 13.5 },
+      "servingSize": 150,
+      "photo": "vegetable-salad-no-mayo-homemade.webp",
+      "ingredientsText": "ziemniaki gotowane, marchewka gotowana, groszek konserwowy, jajko gotowane, ogórek kiszony, seler lub pietruszka, sól, pieprz",
+      "updatedAt": "2026-12-28"
+     }
   ]
 }
