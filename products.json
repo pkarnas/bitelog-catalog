@@ -390,6 +390,16 @@
       "photo": "vegetable-salad-no-mayo-homemade.webp",
       "ingredientsText": "ziemniaki gotowane, marchewka gotowana, groszek konserwowy, jajko gotowane, ogórek kiszony, seler lub pietruszka, sól, pieprz",
       "updatedAt": "2026-12-28"
+     },
+     {
+      "id": "pork-belly-roll-roasted",
+      "name": "Boczek rolowany pieczony",
+      "unit": "g",
+      "per100": { "kcal": 375, "protein": 16.5, "fat": 34, "carbs": 0.5 },
+      "servingSize": 100,
+      "photo": "pork-belly-roll-roasted.webp",
+      "ingredientsText": "boczek wieprzowy ze skórą, sól, pieprz, czosnek, przyprawy",
+      "updatedAt": "2026-12-28"
      }
   ]
 }
