@@ -1,0 +1,39 @@
+name: New product
+description: Add a product to the catalog from your phone. Paste the JSON from Gemini and attach the photo.
+title: "[Product] "
+labels: ["product"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the JSON object from Gemini into the first field and attach the photo to the second.
+        The bot adds the product to the catalog and reports the result in a comment.
+
+  - type: textarea
+    id: json
+    attributes:
+      label: Product JSON
+      description: The JSON object from Gemini. Code fences (```json) are fine. Values are per 100 g or ml.
+      placeholder: |
+        {
+          "id": "english-lowercase-slug",
+          "photo": "english-lowercase-slug.webp",
+          "name": "...",
+          "brand": "...",
+          "unit": "g",
+          "per100": { "kcal": 0, "protein": 0, "fat": 0, "carbs": 0 },
+          "packageSize": 0,
+          "servingSize": 0,
+          "ingredientsText": "..."
+        }
+      render: json
+    validations:
+      required: true
+
+  - type: textarea
+    id: photo
+    attributes:
+      label: Photo
+      description: Drag the photo into this field. Leave empty if there is no photo.
+    validations:
+      required: false

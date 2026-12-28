@@ -1,0 +1,10 @@
+{
+  "name": "bitelog-product-intake",
+  "private": true,
+  "type": "module",
+  "description": "Adds a product from a GitHub issue to products.json. Used by .github/workflows/new-product.yml.",
+  "dependencies": {
+    "ajv": "8.17.1",
+    "sharp": "0.33.5"
+  }
+}

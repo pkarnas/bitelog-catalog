@@ -54,6 +54,18 @@ The barcode above is made up.
 The schema cannot check that `id` and `barcode` are unique. The app rejects the whole file when it finds
 a duplicate or any invalid product, and keeps the last good catalog.
 
+## Adding a product from your phone
+
+1. In GitHub (app or browser), open **Issues > New issue > New product**.
+2. Paste the JSON object from Gemini into **Product JSON** and drag the photo into **Photo** (leave it empty if there is none). Gemini prompt:
+
+   > Read the product on the photo. Return only one JSON object in a ```json block, with keys: id (short lowercase English slug with dashes, e.g. vegetable-salad-no-mayo), photo (id + .webp), name, brand, barcode (text, digits only), unit ("g" or "ml"), per100 {kcal, protein, fat, carbs} per 100 g or ml, packageSize, servingSize (in unit), ingredientsText. Omit any key you cannot read. No other keys.
+3. Submit. The `New product intake` workflow appends the entry to `products.json`, converts the photo to WebP (longer side 400 px, saved as `photos/<photo>`, where `<photo>` is the `photo` key from the JSON, or `<id>.webp` when the JSON has none), commits to `main` and comments on the issue with the result. On success the issue is closed; on failure it gets the `needs-attention` label and the comment explains what to fix.
+
+Only the repository owner's issues are processed.
+
+The intake logic lives in `.github/product-intake/add-product.mjs`. To test it locally, run it with `ISSUE_BODY` set to the issue text and `REPO_ROOT` pointing at a copy of the repo, so the real catalog is not touched.
+
 ## Updating
 
 1. Edit `products.json` and add photos to `photos/`. The editor should show no schema errors.

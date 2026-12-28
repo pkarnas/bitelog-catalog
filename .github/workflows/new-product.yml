@@ -1,0 +1,64 @@
+name: New product intake
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: product-intake
+  cancel-in-progress: false
+
+jobs:
+  add-product:
+    # Only the repository owner can add products. The repo is public, so anyone can open an issue.
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      contains(github.event.issue.labels.*.name, 'product')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install intake dependencies
+        working-directory: .github/product-intake
+        run: npm install --no-audit --no-fund
+
+      - name: Add product to products.json
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          RESULT_FILE: ${{ runner.temp }}/result.md
+        run: node .github/product-intake/add-product.mjs
+
+      - name: Commit and push
+        if: steps.add.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.json photos/
+          git commit -m "feat(catalog): add product from issue #${{ github.event.issue.number }}"
+          git push origin HEAD:main
+
+      - name: Comment on the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          RESULT_FILE: ${{ runner.temp }}/result.md
+        run: |
+          if [ "${{ steps.add.outcome }}" = "success" ]; then
+            gh issue comment "$ISSUE_NUMBER" --body-file "$RESULT_FILE"
+            gh issue close "$ISSUE_NUMBER" --reason completed
+          else
+            gh issue comment "$ISSUE_NUMBER" --body-file "$RESULT_FILE" || true
+            gh issue edit "$ISSUE_NUMBER" --add-label needs-attention || true
+          fi
