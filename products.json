@@ -13,7 +13,7 @@
       "servingSize": 130,
       "photo": "marinero-tuna-chunks-own-sauce.webp",
       "ingredientsText": "tuńczyk (Katsuwonus pelamis), woda, sól",
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "marinero-tuna-chunks-vegetable-oil",
@@ -390,7 +390,7 @@
       "servingSize": 150,
       "photo": "vegetable-salad-no-mayo-homemade.webp",
       "ingredientsText": "ziemniaki gotowane, marchewka gotowana, groszek konserwowy, jajko gotowane, ogórek kiszony, seler lub pietruszka, sól, pieprz",
-      "updatedAt": "2026-12-28"
+      "updatedAt": "2026-12-27"
      },
      {
       "id": "pork-belly-roll-roasted",
@@ -400,7 +400,7 @@
       "servingSize": 100,
       "photo": "pork-belly-roll-roasted.webp",
       "ingredientsText": "boczek wieprzowy ze skórą, sól, pieprz, czosnek, przyprawy",
-      "updatedAt": "2026-12-28"
+      "updatedAt": "2026-12-27"
      }
   ]
 }
