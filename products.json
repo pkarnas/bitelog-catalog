@@ -401,6 +401,19 @@
       "photo": "pork-belly-roll-roasted.webp",
       "ingredientsText": "boczek wieprzowy ze skórą, sól, pieprz, czosnek, przyprawy",
       "updatedAt": "2026-12-27"
-     }
+     },
+    {
+      "id": "pilos-high-protein-rice-pudding-chocolate",
+      "barcode": "4335619161498",
+      "name": "High Protein deser mleczno-ryżowy z sosem o smaku czekoladowym",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 92, "protein": 8, "fat": 2.4, "carbs": 9.9 },
+      "packageSize": 200,
+      "servingSize": 200,
+      "photo": "pilos-high-protein-rice-pudding-chocolate.webp",
+      "ingredientsText": "mleko pełne, białka mleka, 15% sos czekoladowy (woda, substancje słodzące: erytrytol, sukraloza; skrobia modyfikowana, 0,5% kakao w proszku, mleko w proszku pełne, 0,1% czekolada w proszku (cukier, kakao w proszku), regulatory kwasowości: kwas cytrynowy, cytryniany sodu; substancja zagęszczająca: guma guar; naturalny aromat, barwnik: karmel), 6% ryż, śmietanka, skrobia modyfikowana, sól, substancja zagęszczająca: guma guar; substancje słodzące: sukraloza, acesulfam K; naturalny aromat wanilii Bourbon",
+      "updatedAt": "2026-12-28"
+    }
   ]
 }
