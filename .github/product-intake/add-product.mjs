@@ -289,13 +289,18 @@ function summarize(product) {
 async function main() {
   const body = process.env.ISSUE_BODY ?? '';
   const resultFile = process.env.RESULT_FILE;
+  const titleFile = process.env.TITLE_FILE;
   let message;
   let ok = true;
   try {
     if (!body.trim()) {
       throw new IntakeError('The issue body is empty.');
     }
-    message = summarize(await addProduct({ body }));
+    const product = await addProduct({ body });
+    message = summarize(product);
+    if (titleFile) {
+      await writeFile(titleFile, product.name.replace(/\s+/g, ' ').trim().slice(0, 200));
+    }
   } catch (error) {
     ok = false;
     if (!(error instanceof IntakeError)) {

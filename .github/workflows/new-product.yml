@@ -15,9 +15,10 @@ concurrency:
 jobs:
   add-product:
     # Only the repository owner can add products. The repo is public, so anyone can open an issue.
+    # The body check picks out issues made from the "New product" form (GitHub writes its field headings into the body).
     if: >-
       github.event.issue.user.login == github.repository_owner &&
-      contains(github.event.issue.labels.*.name, 'product')
+      contains(github.event.issue.body, '### Product JSON')
     runs-on: ubuntu-latest
     steps:
       - name: Check out
@@ -37,6 +38,7 @@ jobs:
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           RESULT_FILE: ${{ runner.temp }}/result.md
+          TITLE_FILE: ${{ runner.temp }}/title.txt
         run: node .github/product-intake/add-product.mjs
 
       - name: Commit and push
@@ -47,6 +49,14 @@ jobs:
           git add products.json photos/
           git commit -m "feat(catalog): add product from issue #${{ github.event.issue.number }}"
           git push origin HEAD:main
+
+      - name: Set issue title from the product name
+        if: steps.add.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          TITLE_FILE: ${{ runner.temp }}/title.txt
+        run: gh issue edit "$ISSUE_NUMBER" --title "$(cat "$TITLE_FILE")"
 
       - name: Comment on the issue
         if: always()

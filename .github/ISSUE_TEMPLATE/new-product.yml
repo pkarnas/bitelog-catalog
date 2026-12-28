@@ -1,7 +1,6 @@
 name: New product
 description: Add a product to the catalog from your phone. Paste the JSON from Gemini and attach the photo.
-title: "[Product] "
-labels: ["product"]
+title: "New product"
 body:
   - type: markdown
     attributes:
