@@ -414,6 +414,18 @@
       "photo": "pilos-high-protein-rice-pudding-chocolate.webp",
       "ingredientsText": "mleko pełne, białka mleka, 15% sos czekoladowy (woda, substancje słodzące: erytrytol, sukraloza; skrobia modyfikowana, 0,5% kakao w proszku, mleko w proszku pełne, 0,1% czekolada w proszku (cukier, kakao w proszku), regulatory kwasowości: kwas cytrynowy, cytryniany sodu; substancja zagęszczająca: guma guar; naturalny aromat, barwnik: karmel), 6% ryż, śmietanka, skrobia modyfikowana, sól, substancja zagęszczająca: guma guar; substancje słodzące: sukraloza, acesulfam K; naturalny aromat wanilii Bourbon",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "lays-oven-baked-grilled-paprika-110g",
+      "name": "Oven Baked Grilled Paprika (110 g)",
+      "brand": "Lay's",
+      "unit": "g",
+      "per100": { "kcal": 437, "protein": 5.6, "fat": 14, "carbs": 71 },
+      "packageSize": 110,
+      "servingSize": 55,
+      "photo": "lays-oven-baked-grilled-paprika-110g.webp",
+      "ingredientsText": "płatki ziemniaczane (60%), skrobia, olej rzepakowy, cukier, emulgatory (lecytyny, mono- i diglicerydy kwasów tłuszczowych), papryka w proszku, sól, preparat serwatkowy z mleka, cebula w proszku, chlorek potasu, glukoza, regulatory kwasowości (kwas cytrynowy, kwas jabłkowy), aromaty, barwnik (ekstrakt z papryki), czosnek w proszku, mąka z karobu, wędzony olej słonecznikowy",
+      "updatedAt": "2026-12-28"
     }
   ]
 }
