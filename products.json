@@ -463,6 +463,18 @@
       "photo": "greek-style-fish-grenadier-homemade.webp",
       "ingredientsText": "miruna (filet), marchew, pietruszka, seler, cebula, koncentrat pomidorowy, olej roślinny, mąka pszenna, sól, pieprz, liść laurowy, ziele angielskie",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "pilos-high-protein-pudding-hazelnut",
+      "barcode": "4335619016217",
+      "name": "High Protein Pudding o smaku orzechów laskowych",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 84, "protein": 10, "fat": 2, "carbs": 6.3 },
+      "packageSize": 200,
+      "servingSize": 200,
+      "photo": "pilos-high-protein-pudding-hazelnut.webp",
+      "updatedAt": "2026-12-29"
     }
   ]
 }
