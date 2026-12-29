@@ -475,6 +475,17 @@
       "servingSize": 200,
       "photo": "pilos-high-protein-pudding-hazelnut.webp",
       "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "banana-raw",
+      "name": "Banan (obrany)",
+      "unit": "g",
+      "per100": { "kcal": 89, "protein": 1.1, "fat": 0.3, "carbs": 22.8 },
+      "packageSize": 120,
+      "servingSize": 120,
+      "photo": "banana-raw.webp",
+      "ingredientsText": "banan",
+      "updatedAt": "2026-12-29"
     }
   ]
 }
