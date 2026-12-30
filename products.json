@@ -499,6 +499,19 @@
       "photo": "delikate-mozzarella-mini-150g.webp",
       "ingredientsText": "mleko, sól, podpuszczka mikrobiologiczna, regulator kwasowości: kwas cytrynowy. Składniki zalewy: woda, sól",
       "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "go-active-protein-pudding-chocolate-200g",
+      "barcode": "8595588200727",
+      "name": "Protein Pudding Chocolate Flavour",
+      "brand": "GO Active",
+      "unit": "g",
+      "per100": { "kcal": 81, "protein": 10, "fat": 1.5, "carbs": 6.4 },
+      "packageSize": 200,
+      "servingSize": 200,
+      "photo": "go-active-protein-pudding-chocolate-200g.webp",
+      "ingredientsText": "mleko 85 %, białka mleka, kakao w proszku o obniżonej zawartości tłuszczu 2,5 %, skrobie modyfikowane, naturalne aromaty, regulator kwasowości: fosforany sodu, substancja zagęszczająca: karagen; substancje słodzące: acesulfam K, sukraloza",
+      "updatedAt": "2026-12-30"
     }
   ]
 }
