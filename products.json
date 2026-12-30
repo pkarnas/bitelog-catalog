@@ -539,6 +539,19 @@
       "photo": "pilos-high-protein-cheese-slices-200g.webp",
       "ingredientsText": "mleko, białka serwatkowe z mleka, sól, bakterie fermentacji kwasu mlekowego",
       "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "arla-apetina-cream-cheese-skyr-natural-125g",
+      "barcode": "5711953121609",
+      "name": "Apetina Serek Kremowy Naturalny SKYR (125 g)",
+      "brand": "Arla",
+      "unit": "g",
+      "per100": { "kcal": 139, "protein": 10, "fat": 9, "carbs": 3.6 },
+      "packageSize": 125,
+      "servingSize": 10,
+      "photo": "arla-apetina-cream-cheese-skyr-natural-125g.webp",
+      "ingredientsText": "maślanka (z mleka), SKYR (mleko odtłuszczone, kultury bakterii kwasu mlekowego, enzym koagulujący: podpuszczka mikrobiologiczna), śmietanka (z mleka), koncentrat białka mleka, sól, kultury bakterii kwasu mlekowego",
+      "updatedAt": "2026-12-30"
     }
   ]
 }
