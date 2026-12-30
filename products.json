@@ -486,6 +486,19 @@
       "photo": "banana-raw.webp",
       "ingredientsText": "banan",
       "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "delikate-mozzarella-mini-150g",
+      "barcode": "5906040064093",
+      "name": "Mozzarella MINI (150 g po odsączeniu)",
+      "brand": "Delikate",
+      "unit": "g",
+      "per100": { "kcal": 248, "protein": 17.5, "fat": 19, "carbs": 1.5 },
+      "packageSize": 150,
+      "servingSize": 75,
+      "photo": "delikate-mozzarella-mini-150g.webp",
+      "ingredientsText": "mleko, sól, podpuszczka mikrobiologiczna, regulator kwasowości: kwas cytrynowy. Składniki zalewy: woda, sól",
+      "updatedAt": "2026-12-30"
     }
   ]
 }
