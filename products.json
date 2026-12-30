@@ -526,6 +526,19 @@
       "photo": "pikok-pure-smoked-turkey-breast-100g.webp",
       "ingredientsText": "mięso z fileta z piersi indyka, skrobia ziemniaczana, sól, przyprawy, aromaty (zawierają seler), glukoza, sok z natki pietruszki, sok z pora, acerola w proszku",
       "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pilos-high-protein-cheese-slices-200g",
+      "barcode": "5902208001290",
+      "name": "High Protein Ser żółty w plastrach (200 g)",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 198, "protein": 31, "fat": 8.2, "carbs": 0 },
+      "packageSize": 200,
+      "servingSize": 15,
+      "photo": "pilos-high-protein-cheese-slices-200g.webp",
+      "ingredientsText": "mleko, białka serwatkowe z mleka, sól, bakterie fermentacji kwasu mlekowego",
+      "updatedAt": "2026-12-30"
     }
   ]
 }
