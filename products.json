@@ -75,18 +75,6 @@
       "updatedAt": "2026-12-27"
     },
     {
-      "id": "pilos-high-protein-yellow-cheese",
-      "barcode": "5902208001290",
-      "name": "Ser żółty High Protein",
-      "brand": "Pilos",
-      "unit": "g",
-      "per100": { "kcal": 198, "protein": 31, "fat": 8.2, "carbs": 0 },
-      "packageSize": 200,
-      "servingSize": 14,
-      "ingredientsText": "mleko, sól, kultury bakterii, podpuszczka",
-      "updatedAt": "2026-12-25"
-    },
-    {
       "id": "egg-m",
       "name": "Jajko kurze, rozmiar M (bez skorupki)",
       "unit": "g",
