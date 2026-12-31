@@ -552,6 +552,19 @@
       "photo": "arla-apetina-cream-cheese-skyr-natural-125g.webp",
       "ingredientsText": "maślanka (z mleka), SKYR (mleko odtłuszczone, kultury bakterii kwasu mlekowego, enzym koagulujący: podpuszczka mikrobiologiczna), śmietanka (z mleka), koncentrat białka mleka, sól, kultury bakterii kwasu mlekowego",
       "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "sushi-4you-noriko-225g",
+      "barcode": "5905279712751",
+      "name": "Sushi Noriko (225 g)",
+      "brand": "Sushi 4You",
+      "unit": "g",
+      "per100": { "kcal": 151, "protein": 3.2, "fat": 3.7, "carbs": 25 },
+      "packageSize": 225,
+      "servingSize": 225,
+      "photo": "sushi-4you-noriko-225g.webp",
+      "ingredientsText": "77,4% gotowany ryż w zalewie (woda, ryż, cukier, olej rzepakowy, ocet spirytusowy, sól, ocet ryżowy, regulator kwasowości: kwas mlekowy), 4,4% pasta łososiowa [67,2% mięso z łososia atlantyckiego separowane mechanicznie, pieczone, sos teriyaki (woda, cukier, alkoholowy napój ryżowy, nasiona soi, pszenica, sól, mąka kukurydziana), substancja zagęszczająca: celuloza; cukier, skrobia, prażone nasiona sezamu białego, nasiona sezamu czarnego, suszona cebula, regulator kwasowości: kwas askorbinowy, kwas mlekowy], 2,5% sos sojowy (woda, nasiona soi, pszenica, sól), 2,4% śledź marynowany (filet ze śledzia atlantyckiego, sól, ocet spirytusowy, regulator kwasowości: kwas octowy, substancja konserwująca: benzoesan sodu, substancja słodząca: sacharynian sodu), 2,3% marchew marynowana (marchew, cukier, ocet ryżowy, sos sojowy (woda, nasiona soi, pszenica, sól), regulator kwasowości: kwas octowy, kwas cytrynowy; substancja konserwująca: sorbinian potasu; substancje słodzące: aspartam, sukraloza, sacharynian sodu), 2,0% serek śmietankowy z imitacją kawioru z alg morskich o smaku wasabi [77% serek śmietankowy (mleko, śmietanka, kultury bakterii mlekowych, podpuszczka mikrobiologiczna, białka mleka, sól), 23% imitacja kawioru z alg morskich o smaku wasabi (61% ekstrakt z alg morskich, syrop cukru inwertowanego, olej rzepakowy, sól, aromat, regulator kwasowości: kwas cytrynowy; substancje konserwujące: sorbinian potasu, benzoesan sodu; barwniki: kompleksy miedziowe chlorofili i chlorofilin, kurkumina)], 1,6% sos chrzanowy o smaku wasabi (woda, 18% chrzan w proszku, błonnik grochowy, gorczyca w proszku, sól, cukier, 0,02% wasabi w proszku, barwniki: kurkumina, kompleksy miedziowe chlorofili i chlorofilin; naturalne aromaty, teksturyzowane białko pszenne), 1,4% paluszki z surimi [48% ryby, woda, skrobia pszenna, cukier, sól, naturalny aromat (zawiera skorupiaki), olej rzepakowy, białko jaja w proszku, barwnik: ekstrakt z papryki], 1,2% rzodkiew marynowana (rzodkiew, ocet ryżowy, cukier, sól, kurkuma), 0,9% majonez (olej rzepakowy, woda, żółtko jaja w proszku, ocet spirytusowy, mączka z gorczycy, cukier, sól, przyprawy), 0,7% marchew suszona, algi morskie prażone nori, 0,3% szczypior",
+      "updatedAt": "2026-12-31"
     }
   ]
 }
