@@ -589,6 +589,19 @@
       "photo": "vemondo-high-protein-burger-roslinny-ze-slonecznikiem-170g.webp",
       "ingredientsText": "woda, 17 % nasiona słonecznika, 16 % teksturowane białko pszenne (białko pszenne, mąka pszenna), olej rzepakowy, gluten pszenny, mąka z amarantusa, teksturowane białko grochu, ekstrakt z cebuli, ekstrakty drożdżowe, suszony czosnek, suszona cebula, sól, pieprz czarny mielony",
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "rzeznik-burger-wolowy-220g",
+      "barcode": "20932374",
+      "name": "Burger wołowy (220 g)",
+      "brand": "Rzeźnik",
+      "unit": "g",
+      "per100": { "kcal": 211, "protein": 18, "fat": 15, "carbs": 0.6 },
+      "packageSize": 220,
+      "servingSize": 110,
+      "photo": "rzeznik-burger-wolowy-220g.webp",
+      "ingredientsText": "98 % mięso wołowe, sól, pieprz czarny mielony, przeciwutleniacz: askorbinian sodu; koncentrat buraka czerwonego",
+      "updatedAt": "2027-01-01"
     }
   ]
 }
