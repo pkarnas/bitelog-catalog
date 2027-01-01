@@ -628,6 +628,19 @@
       "photo": "kotlin-ketchup-lagodny-450g.webp",
       "ingredientsText": "pomidory (160 g pomidorów zużyto na 100 g produktu), cukier, ocet, skrobia modyfikowana, sól, regulator kwasowości - kwas cytrynowy, naturalne aromaty, przyprawy",
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "pilos-mimolette-holenderski-150g",
+      "barcode": "5900486022020",
+      "name": "Mimolette Holenderski ser w plastrach (150 g)",
+      "brand": "Pilos",
+      "unit": "g",
+      "per100": { "kcal": 320, "protein": 25, "fat": 24, "carbs": 0 },
+      "packageSize": 150,
+      "servingSize": 19,
+      "photo": "pilos-mimolette-holenderski-150g.webp",
+      "ingredientsText": "mleko pasteryzowane, sól, bakterie fermentacji kwasu mlekowego, barwnik: annato norbiksyna",
+      "updatedAt": "2027-01-01"
     }
   ]
 }
