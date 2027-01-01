@@ -602,6 +602,19 @@
       "photo": "rzeznik-burger-wolowy-220g.webp",
       "ingredientsText": "98 % mięso wołowe, sól, pieprz czarny mielony, przeciwutleniacz: askorbinian sodu; koncentrat buraka czerwonego",
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "piekarnia-w-sercu-lidla-maxi-burger-z-nasionami-sezamu-328g",
+      "barcode": "4335619141940",
+      "name": "Maxi Burger bułki pszenne z nasionami sezamu (328 g)",
+      "brand": "Piekarnia w sercu Lidla",
+      "unit": "g",
+      "per100": { "kcal": 330, "protein": 8.3, "fat": 9.4, "carbs": 52 },
+      "packageSize": 328,
+      "servingSize": 82,
+      "photo": "piekarnia-w-sercu-lidla-maxi-burger-z-nasionami-sezamu-328g.webp",
+      "ingredientsText": "57,2 % mąka pszenna, 15,8 % zakwas pszenny (mąka pszenna, woda), woda, olej rzepakowy, cukier, drożdże, 3 % nasiona sezamu, sól, białka mleka",
+      "updatedAt": "2027-01-01"
     }
   ]
 }
