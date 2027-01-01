@@ -576,6 +576,19 @@
       "photo": "homemade-cream-horn.webp",
       "ingredientsText": "mąka pszenna tortowa typ 450, masło, kwaśna śmietana 18%, serek mascarpone, śmietanka 36%, cukier, cukier puder",
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "vemondo-high-protein-burger-roslinny-ze-slonecznikiem-170g",
+      "barcode": "4056489358527",
+      "name": "High Protein Burger roślinny ze słonecznikiem (170 g)",
+      "brand": "Vemondo",
+      "unit": "g",
+      "per100": { "kcal": 347, "protein": 26.1, "fat": 22.4, "carbs": 8.8 },
+      "packageSize": 170,
+      "servingSize": 85,
+      "photo": "vemondo-high-protein-burger-roslinny-ze-slonecznikiem-170g.webp",
+      "ingredientsText": "woda, 17 % nasiona słonecznika, 16 % teksturowane białko pszenne (białko pszenne, mąka pszenna), olej rzepakowy, gluten pszenny, mąka z amarantusa, teksturowane białko grochu, ekstrakt z cebuli, ekstrakty drożdżowe, suszony czosnek, suszona cebula, sól, pieprz czarny mielony",
+      "updatedAt": "2027-01-01"
     }
   ]
 }
