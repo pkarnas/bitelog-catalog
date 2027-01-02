@@ -654,6 +654,19 @@
       "photo": "makarony-polskie-makaron-jajeczny-wstazki-zawijane-300g.webp",
       "ingredientsText": "mąka pszenna, mąka z pszenicy twardej (Triticum durum), masa jajowa pasteryzowana (19,8%), przyprawa: kurkuma",
       "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "dobra-kaloria-kulki-kakao-i-nuta-pomaranczy-65g",
+      "barcode": "5903548002497",
+      "name": "Kulki Kakao & Nuta Pomarańczy (65 g)",
+      "brand": "Dobra Kaloria",
+      "unit": "g",
+      "per100": { "kcal": 360, "protein": 7.7, "fat": 10, "carbs": 53 },
+      "packageSize": 65,
+      "servingSize": 5,
+      "photo": "dobra-kaloria-kulki-kakao-i-nuta-pomaranczy-65g.webp",
+      "ingredientsText": "daktyle suszone (77 %), orzechy nerkowca, migdały, kruszone ziarna kakaowca (3 %), kakao o obniżonej zawartości tłuszczu (3 %), kakao (1 %), olejek pomarańczowy (0,05 %)",
+      "updatedAt": "2027-01-02"
     }
   ]
 }
