@@ -641,6 +641,19 @@
       "photo": "pilos-mimolette-holenderski-150g.webp",
       "ingredientsText": "mleko pasteryzowane, sól, bakterie fermentacji kwasu mlekowego, barwnik: annato norbiksyna",
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "makarony-polskie-makaron-jajeczny-wstazki-zawijane-300g",
+      "barcode": "5903077003460",
+      "name": "Makaron jajeczny wstążki zawijane (300 g)",
+      "brand": "Makarony Polskie",
+      "unit": "g",
+      "per100": { "kcal": 375, "protein": 13, "fat": 2.8, "carbs": 72 },
+      "packageSize": 300,
+      "servingSize": 100,
+      "photo": "makarony-polskie-makaron-jajeczny-wstazki-zawijane-300g.webp",
+      "ingredientsText": "mąka pszenna, mąka z pszenicy twardej (Triticum durum), masa jajowa pasteryzowana (19,8%), przyprawa: kurkuma",
+      "updatedAt": "2027-01-02"
     }
   ]
 }
